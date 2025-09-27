@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614597479275",
+    "project_id": "assignmentapp-c8b40",
+    "storage_bucket": "assignmentapp-c8b40.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614597479275:android:e93807bc95a7be50211a2e",
+        "android_client_info": {
+          "package_name": "com.example.assignmentapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-dQVqQ2Rdg1Hg0cr5_COwdxYHvPD2b0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
